@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><title>Checkout</title>
+    <link rel="stylesheet" href="home.css">
+    <style>
+        .form-box { max-width: 500px; margin: 40px auto; background: #fff; padding: 30px; border-radius: 15px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); }
+        input { width: 100%; padding: 12px; margin-bottom: 15px; border: 1px solid #ddd; border-radius: 8px; }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <h1 class="logo" onclick="location.href='index.html'">Boutique Eats</h1>
+    </header>
+    <main>
+        <div class="form-box">
+            <h3>📍 Delivery Details</h3>
+            <form id="orderForm" style="margin-top:20px;">
+                <input type="text" name="userName" placeholder="Your Name" required>
+                <input type="text" name="userStreet" placeholder="Street Address" required>
+                <input type="text" name="userPhone" placeholder="Phone Number" required>
+                <button type="submit" class="addBtn" style="width:100%;">Place Order</button>
+            </form>
+        </div>
+    </main>
+    <script src="config.js"></script>
+    <script src="checkout.js"></script>
+</body>
+</html>

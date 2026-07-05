@@ -1,0 +1,17 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: sans-serif; }
+body { background: #fdfbfc; }
+.header { display: flex; justify-content: space-between; padding: 20px 40px; background: #fff; border-bottom: 1px solid #eee; }
+.logo { color: #a63a00; cursor: pointer; }
+nav a { margin: 0 15px; text-decoration: none; color: #666; }
+nav a.active { color: #a63a00; font-weight: bold; }
+.cart-icon { position: relative; cursor: pointer; font-size: 20px; }
+#cart-count { background: #a63a00; color: #fff; font-size: 12px; padding: 2px 6px; border-radius: 50%; position: absolute; top: -10px; right: -10px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; padding: 40px; }
+.card { background: #fff; border-radius: 15px; overflow: hidden; box-shadow: 0 4px 10px rgba(0,0,0,0.05); position: relative; }
+.img-box img { width: 100%; height: 200px; object-fit: cover; cursor: pointer; }
+.likeBtn { position: absolute; top: 10px; right: 10px; background: #fff; border: none; width: 35px; height: 35px; border-radius: 50%; cursor: pointer; color: #ccc; }
+.likeBtn.liked { color: #b80021; }
+.info { padding: 20px; }
+.row { display: flex; justify-content: space-between; align-items: center; margin-top: 15px; }
+.price { font-size: 18px; font-weight: bold; color: #b80021; }
+.addBtn { background: #a63a00; color: #fff; border: none; padding: 8px 20px; border-radius: 20px; cursor: pointer; font-weight: bold; }
